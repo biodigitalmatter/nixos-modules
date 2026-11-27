@@ -1,0 +1,8 @@
+{"v":"1.1.0"
+,"i":{
+"nixpkgs":{"sn":"nixpkgs-src","kd":[1,{"ft":0,"ur":"https://releases.nixos.org/nixos/unstable/nixos-26.11pre1125864.2786a2a72088/nixexprs.tar.xz","ms":[]}],"ha":{"al":0,"vl":"sha256-pAEASBc6wof0S58XcSEdZoQ2iFQDkCnZwH+wFLrkd1Q="},"fv":"https://releases.nixos.org/nixos/unstable/nixos-26.11pre1125864.2786a2a72088","ps":[]}
+,"import-tree":{"sn":"import-tree-src","kd":[2,{"ft":0,"rp":"https://github.com/denful/import-tree","ms":[],"rf":[1,"main"],"dt":"2026-09-03T14:25:10-06:00","sm":false,"lf":false,"lr":"eb1b52eaecc57f7c136d07ae8a93e724dfecac46"}],"ha":{"al":0,"vl":"sha256-ljEMTXP/rH0tOvDzc9gzwww6KcHRPRnEHzd9lK48V7s="},"fv":null,"ps":[]}
+,"with-inputs":{"sn":"with-inputs-src","kd":[2,{"ft":0,"rp":"https://github.com/denful/with-inputs","ms":[],"rf":[1,"main"],"dt":"2026-11-13T01:52:07-06:00","sm":false,"lf":false,"lr":"7c09a78e2b52d7842fb6bc6ff7fe9a83834a59b2"}],"ha":{"al":0,"vl":"sha256-I779d5t/5NmwtjAAxutoONjD9xG1Rn6IPl+BfbWYIDY="},"fv":null,"ps":[]}
+}
+,"p":{}
+}
